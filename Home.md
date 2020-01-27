@@ -14,7 +14,7 @@
 
 ### Tasks
 
-* Record and explore ability and limitations of this project
+* Record and explore ability and limitations of this project  
 * Maintain and document everything for Github repo.  
     * View other repositories with excellent README .md files.  
     * Ensure environments and issues are documented.  
