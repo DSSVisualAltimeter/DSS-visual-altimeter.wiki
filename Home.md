@@ -1,15 +1,5 @@
 # Visual Altimeter
 
-## Project Requirements:
-  
-- Windows or Linux OS' are able to collect images in Airsim
-- Python 3.6+
-- Define image amount: 10000
-- Define split size: 80/20
-- Define the size of each image (goal is 224x224)
-- Define grayscale or color: grayscale
-- Define the number of classes: 3
-
 ***
 
 # Project Scope
@@ -52,8 +42,7 @@
 
 ### Tasks
 
-* Utilize the AirSim environment to create and label image data for training.  
-* Optimize the data collection process.  
+* Utilize the AirSim environment to create and label image data for training  
 * Document code and Time it takes to run.  
  
 ### Data Collection Requirements:
