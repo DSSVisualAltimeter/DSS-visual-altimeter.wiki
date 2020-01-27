@@ -5,8 +5,8 @@
 # Project Scope
 
 1. [Documentation](#documentation)  
-2. [Modeling](#modeling)  
-3. [Data Collection](#data-collection)  
+2. [Data Collection](#data-collection)  
+3. [Modeling](#modeling)  
 
 ***
 
