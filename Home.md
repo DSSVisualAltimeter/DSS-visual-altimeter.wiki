@@ -10,7 +10,7 @@
 
 ***
 
-## 1. Documentation
+## Documentation
 
 ### Tasks
 
@@ -38,7 +38,7 @@
 
 ***
 
-## 2. Data Collection
+## Data Collection
 
 ### Tasks
 
@@ -75,7 +75,7 @@ The following is a description of what is happening in the collect_images.py fil
 
 ***
 
-## 3. Modeling
+## Modeling
 
 ### Tasks
 
