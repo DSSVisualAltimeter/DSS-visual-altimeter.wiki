@@ -12,19 +12,25 @@
 
 ***
 
-# Project Scope
+## Project Scope
 
 1. [Documentation](#documentation)  
 2. [Modeling](#modeling)  
 3. [Data Collection](#data-collection)  
 
-## Documentation
+***
 
-## Modeling
+### 1. Documentation
 
-## Data Collection
+***
 
+### 2. Modeling
 
+***
+
+### 3. Data Collection
+
+***
 
 
 
