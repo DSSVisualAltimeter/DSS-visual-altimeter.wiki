@@ -1,6 +1,6 @@
 # Visual Altimeter
 
-# Project Requirements:
+## Project Requirements:
   
 - Windows or Linux OS' are able to collect images in Airsim
 - Python 3.6+
