@@ -70,16 +70,16 @@
 
 The following is a description of what is happening in the collect_images.py file. 
 
-Steps collect_images.py script goes through the neighborhood environment in Airsim (5-10 Minute for 10,000 images).  
-The simulator must be launched.  
-The drone follows a rectangular route according to every 5 units (delta) at altitudes of 60, 75, and 90 ft altitudes and labels them.  
-Defined path points.  
-SimCoordinates() evenly spaces images between points.   
-Client.set_orientation() sets the camera and vehicle orientation .   
+* Steps collect_images.py script goes through the neighborhood environment in Airsim (5-10 Minute for 10,000 images).  
+* The simulator must be launched.  
+* The drone follows a rectangular route according to every 5 units (delta) at altitudes of 60, 75, and 90 ft.    altitudes and labels them.  
+* Defined path points.  
+* SimCoordinates() evenly spaces images between points.   
+* Client.set_orientation() sets the camera and vehicle orientation.   
 
 #### Future State
 
-*Data will collect hundreds of thousands of images in 224x224 pixels to classify 10 different altitudes and upload them to the directory.  
+* Data will collect hundreds of thousands of images in 224x224 pixels to classify 10 different altitudes and upload them to the directory.  
 * .md file will have instructions and descriptions on how to collect data.  
 * Code explanations within collect_images.py script will be in comments.  
 * Edit Script to run over 10 different altitudes (Classifications)
@@ -104,7 +104,7 @@ Client.set_orientation() sets the camera and vehicle orientation .
 
 #### Future State
 
-* Document and add comments to code base to help beginners out
+* Document and add comments to the code base to help beginners out
 * Use Keras/Pytorch to use ResNet50 on hundreds of thousands of images
 * Classifies images into 10 different altitudes
 
