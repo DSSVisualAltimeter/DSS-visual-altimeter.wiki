@@ -12,7 +12,7 @@
 
 ***
 
-## Project Scope
+# Project Scope
 
 1. [Documentation](#documentation)  
 2. [Modeling](#modeling)  
