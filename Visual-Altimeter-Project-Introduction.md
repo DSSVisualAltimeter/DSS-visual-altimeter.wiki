@@ -82,7 +82,9 @@ The following is a description of what is happening in the collect_images.py fil
 ### Tasks
 
 * Set up the small scale(few images) POC for a Resnet50 in Keras
-    * Keras or Pytorch
+    * 1000 images (224x224)
+    * Define/Visualize Measurement Process
+* Set up the small scale(few images) POC for a Resnet50 in Pytorch
     * 1000 images (224x224)
     * Define/Visualize Measurement Process
 * Optimize any preprocessing or model steps
